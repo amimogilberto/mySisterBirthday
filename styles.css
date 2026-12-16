@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  background: linear-gradient( #caa282, #f0d32c);
+  color: #1e2326;
+  text-align: center;
+}
+
+.hero {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.title {
+  text-shadow: 3px 3px 5px #f0d32c;
+  margin-top: 20px;
+}
+
+#byears {
+  background-color: #d4644e;
+  padding: 5px 18px;
+  margin-bottom: 5px;
+  border-radius: 4px;
+  margin-top: 10px;
+  text-shadow: 3px 3px 5px #f0d32c;
+  margin-top: 20px;
+}
+
+#bdates {
+  background-color: #d4644e;
+  padding: 5px 18px;
+  margin-top: 5px;
+  border-radius: 4px;
+  text-shadow: 3px 3px 5px #f0d32c;
+  margin-top: 20px;
+}
+p {
+  font-weight: bold;
+}
+.profile {
+  width: 200px;
+  object-fit: cover;
+  box-shadow: 0 0 7px black;
+  border: 3px solid #f0d32c;
+}
+
+.gift-section{
+  margin-top: 50px;
+}
+
+.gift-title{
+  margin-bottom: 3px;
+}
+
+.gift-hint{
+  margin-top: 0;
+}
+
+.gift-img,
+.heart-img,
+.reaction-img, 
+.describe-img,
+.badass-img,
+.special-img
+{
+  background-image: url("gift-cover.jpg");
+  background-size: cover;
+  width: 400px;
+  height: 400px;
+  border: 8px solid #f0d32c;
+  border-radius: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gift-img:hover {
+  background-image: url("happy.gif");
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+}
+
+.heart-img:hover{
+  background-image: url("In\ Love\ Heart\ Eyes\ GIF.gif");
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+}
+
+.reaction-img:hover{
+  background-image: url("hot.gif");
+
+}
+.describe-img:hover{
+  background-image: url("genius.gif");
+}
+
+.badass-img:hover{
+  background-image: url("badass.gif");
+}
+
+#last{
+  margin-top: 100px;
+}
+
+.special-img{
+  height: 200px;
+}
+
+.special-img:hover{
+  background-image: url("cheers.gif");
+}
+
+footer{
+  font-style: italic;
+  padding: 30px;
+}
