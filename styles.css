@@ -75,31 +75,32 @@ p {
   display: block;
   margin-left: auto;
   margin-right: auto;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
 }
 
-.gift-img:hover {
+.gift-img.is-revealed {
   background-image: url("happy.gif");
   background-size: cover;
   background-position: center;
-  cursor: pointer;
 }
 
-.heart-img:hover{
+.heart-img.is-revealed {
   background-image: url("In\ Love\ Heart\ Eyes\ GIF.gif");
   background-size: cover;
   background-position: center;
-  cursor: pointer;
 }
 
-.reaction-img:hover{
+.reaction-img.is-revealed {
   background-image: url("hot.gif");
-
 }
-.describe-img:hover{
+
+.describe-img.is-revealed {
   background-image: url("genius.gif");
 }
 
-.badass-img:hover{
+.badass-img.is-revealed {
   background-image: url("badass.gif");
 }
 
@@ -111,8 +112,48 @@ p {
   height: 200px;
 }
 
-.special-img:hover{
+.special-img.is-revealed {
   background-image: url("cheers.gif");
+}
+
+@media (hover: hover) {
+  .gift-img:hover {
+    background-image: url("happy.gif");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .heart-img:hover {
+    background-image: url("In\ Love\ Heart\ Eyes\ GIF.gif");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .reaction-img:hover {
+    background-image: url("hot.gif");
+  }
+
+  .describe-img:hover {
+    background-image: url("genius.gif");
+  }
+
+  .badass-img:hover {
+    background-image: url("badass.gif");
+  }
+
+  .special-img:hover {
+    background-image: url("cheers.gif");
+  }
+}
+
+.gift-img:focus-visible,
+.heart-img:focus-visible,
+.reaction-img:focus-visible,
+.describe-img:focus-visible,
+.badass-img:focus-visible,
+.special-img:focus-visible {
+  outline: 3px solid #1e2326;
+  outline-offset: 4px;
 }
 
 footer{

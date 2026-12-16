@@ -21,41 +21,45 @@
       <h2 id="bdates">11.01.2027</h2>
     </div>
 
-        <div class="gift-section">
+    <div class="gift-section">
       <h2 class="gift-title">Here's how happy I am for you today 🥳</h2>
-      <h3 class="gift-hint">Hover over the gift</h3>
-      <div
-        class="gift-img"
-      >
+      <h3 class="gift-hint">Hover over or tap the gift</h3>
+      <button class="gift-img" type="button" aria-label="Reveal the birthday surprise" aria-pressed="false"></button>
     </div>
 
     <div class="gift-section">
       <h2 class="gift-title">Here is how my heart beats when i see you</h2>
-      <div
-        class="heart-img"
-      >
+      <button class="heart-img" type="button" aria-label="Reveal how my heart beats" aria-pressed="false"></button>
     </div>
 
     <div class="gift-section">
       <h2 class="gift-title">How people react when you enter the room 😍</h2>
-      <div class="reaction-img" ></div>
+      <button class="reaction-img" type="button" aria-label="Reveal how people react" aria-pressed="false"></button>
     </div>
 
     <div class="gift-section">
       <h2 class="gift-title">If I had to describe you with ONE word 👇</h2>
-      <div class="describe-img" ></div>
+      <button class="describe-img" type="button" aria-label="Reveal one word to describe you" aria-pressed="false"></button>
     </div>
 
     <div class="gift-section">
       <h2 class="gift-title">The only person as badass as you 💪</h2>
-      <div class="badass-img" ></div>
+      <button class="badass-img" type="button" aria-label="Reveal the badass reaction" aria-pressed="false"></button>
     </div>
         
     <div class="gift-section">
       <h2 class="gift-title" id="last">This one is for you, my sister❤️🍷</h2>
-      <div class="special-img" ></div>
+      <button class="special-img" type="button" aria-label="Reveal the special birthday message" aria-pressed="false"></button>
     </div>
 
+    <script>
+      document.querySelectorAll(".gift-img, .heart-img, .reaction-img, .describe-img, .badass-img, .special-img").forEach((card) => {
+        card.addEventListener("click", () => {
+          const revealed = card.classList.toggle("is-revealed");
+          card.setAttribute("aria-pressed", String(revealed));
+        });
+      });
+    </script>
   </body>
 
   <footer>
